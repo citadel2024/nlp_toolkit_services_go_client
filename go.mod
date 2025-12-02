@@ -1,4 +1,4 @@
-module github.com/citadel2024/word_segment_grpc_go
+module github.com/citadel2024/nlp_toolkit_services_go_client
 
 go 1.23.4
 
